@@ -93,3 +93,45 @@ h2 {
 .course h4 {
     color: #a1e9b5;
 }
+
+/* 2-QISM */
+#oqituvchilar {
+    margin: 0 auto;
+    margin-bottom: 50px;
+    width: 115%;
+    padding: 22px; 
+    justify-content: center; 
+    align-items: center; 
+    padding-left: 300px;
+}
+.teachers {
+    margin-top: 25px;
+    display: flex;
+    gap: 14px;
+    width: 65%;
+}
+
+.teacher {
+    background-color: #173e2b;
+    width: 33.3%;
+    padding: 22px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.teacher img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 12px;
+}
+
+.teacher h3 {
+    font-size: 19px;
+}
+
+.teacher p {
+    margin-top: 5px;
+}
+/* 2-QISM */
